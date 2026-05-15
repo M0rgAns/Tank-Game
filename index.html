@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tank Duel 2D</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="game-container">
+        <canvas id="gameCanvas"></canvas>
+        <div id="ui-layer">
+            <div id="p1-health" class="health-bar-container">
+                <div class="label">P1</div>
+                <div class="bar"><div class="fill" style="width: 100%"></div></div>
+            </div>
+            <div id="p2-health" class="health-bar-container">
+                <div class="label">P2</div>
+                <div class="bar"><div class="fill" style="width: 100%"></div></div>
+            </div>
+        </div>
+        <div id="instructions-overlay">
+            <div class="instructions-content">
+                <h1>Tank Duel 2D</h1>
+                <div class="controls-grid">
+                    <div class="player-controls">
+                        <h2 style="color: #00ccff;">Player 1</h2>
+                        <p><strong>W / S:</strong> Move Forward/Back</p>
+                        <p><strong>A / D:</strong> Rotate</p>
+                        <p><strong>Space:</strong> Fire</p>
+                    </div>
+                    <div class="player-controls">
+                        <h2 style="color: #ff4444;">Player 2</h2>
+                        <p><strong>Arrow Keys:</strong> Move & Rotate</p>
+                        <p><strong>Enter:</strong> Fire</p>
+                    </div>
+                </div>
+                <button id="start-btn">Start Duel</button>
+            </div>
+        </div>
+        <div id="overlay" class="hidden">
+            <h1 id="winner-text">Player 1 Wins!</h1>
+            <button id="restart-btn">Restart Game</button>
+        </div>
+    </div>
+    <script type="module" src="src/main.js"></script>
+</body>
+</html>
